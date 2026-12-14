@@ -1,4 +1,18 @@
- M scripts/gerar_documentos.py
-?? README.md
-?? docs/
-?? operacao/
+ M docs/evidencias/final/comandos.json
+ M docs/evidencias/final/complexidade.json
+ M docs/evidencias/final/coverage.json
+ M docs/evidencias/final/coverage.xml
+ M docs/evidencias/final/htmlcov/class_index.html
+ M docs/evidencias/final/htmlcov/function_index.html
+ M docs/evidencias/final/htmlcov/index.html
+ M docs/evidencias/final/junit.xml
+ M docs/evidencias/final/pytest.txt
+ M docs/evidencias/final/resumo.json
+ M docs/evidencias/git/arquivos_versionados.txt
+ M docs/evidencias/git/autores.txt
+ M docs/evidencias/git/commits.txt
+ M docs/evidencias/git/contagem.txt
+ M docs/evidencias/git/log.txt
+ M scripts/auditar_git.py
+?? .gitattributes
+?? docs/evidencias/git/55675e3b5d41_alteracoes.txt

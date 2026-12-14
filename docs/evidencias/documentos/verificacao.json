@@ -3,27 +3,32 @@
     {
       "arquivo": "docs/relatorio_qualidade.pdf",
       "paginas": 2,
-      "texto_fora_pagina": 0
+      "texto_fora_pagina": 0,
+      "sha256": "ab5c2edf31d5263633acec15e7256dd0a970aeece961871d3324d902eaf5ee39"
     },
     {
       "arquivo": "docs/documento_projeto.pdf",
       "paginas": 4,
-      "texto_fora_pagina": 0
+      "texto_fora_pagina": 0,
+      "sha256": "a54de6844e86faad6e3dbd767c28b98a74cbcfc36159eb9864425b8f2af90cf2"
     },
     {
       "arquivo": "docs/contribuicoes_individuais.pdf",
       "paginas": 1,
-      "texto_fora_pagina": 0
+      "texto_fora_pagina": 0,
+      "sha256": "229f8d7d90bd82f53bff9f4ea392bcd1581c36c46447e37a774931b9e8685054"
     },
     {
       "arquivo": "docs/historico_contribuicoes_git.pdf",
       "paginas": 1,
-      "texto_fora_pagina": 0
+      "texto_fora_pagina": 0,
+      "sha256": "5c83711a02f78b7388b094f6e6cede96646938d93e9d0a6f7c4c9a6d71706620"
     },
     {
       "arquivo": "docs/diagramas/componentes.pdf",
       "paginas": 1,
-      "texto_fora_pagina": 0
+      "texto_fora_pagina": 0,
+      "sha256": "c41277b6ab3dd09169b0a7d6bd13c8dc504294f3842adf1afe6723e7ba968255"
     }
   ],
   "links_quebrados": [],

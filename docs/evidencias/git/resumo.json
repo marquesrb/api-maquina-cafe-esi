@@ -1,10 +1,10 @@
 {
-  "executado_em_utc": "2026-12-14T00:22:53.595033+00:00",
-  "commits": 3,
+  "executado_em_utc": "2026-12-14T00:25:38.506122+00:00",
+  "commits": 4,
   "autores": [
     "Beatriz Marques Ramos Bezerra"
   ],
-  "arquivos_versionados": 26,
+  "arquivos_versionados": 180,
   "remotos": [
     "origin"
   ],
@@ -76,6 +76,27 @@
       ],
       "codigo_saida": 0,
       "arquivo": "1c14541fb0b1_alteracoes.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "show",
+        "--format=",
+        "--numstat",
+        "55675e3b5d41f93e8b67e883b78adee8405b7007"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "55675e3b5d41_alteracoes.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "log",
+        "--all",
+        "--format=%aN <%aE>"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "autores.txt"
     },
     {
       "comando": [
@@ -286,6 +307,790 @@
           "arquivo": "tests/unitarios/test_dominio.py",
           "adicionadas": "186",
           "removidas": "0"
+        }
+      ]
+    },
+    {
+      "sha": "55675e3b5d41f93e8b67e883b78adee8405b7007",
+      "autor": "Beatriz Marques Ramos Bezerra",
+      "email": "48970078+marquesrb@users.noreply.github.com",
+      "data": "2026-12-13T21:24:04-03:00",
+      "assunto": "Consolida documentacao academica, UML e evidencias verificadas",
+      "alteracoes": [
+        {
+          "arquivo": "README.md",
+          "adicionadas": "249",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/casos_teste.md",
+          "adicionadas": "62",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/contribuicoes.md",
+          "adicionadas": "11",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/contribuicoes_individuais.md",
+          "adicionadas": "27",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/contribuicoes_individuais.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/diagramas/componentes.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/diagramas/componentes.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/diagramas/componentes.puml",
+          "adicionadas": "41",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/diagramas/componentes.svg",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/diagramas/estados.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/diagramas/estados.puml",
+          "adicionadas": "21",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/diagramas/estados.svg",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/documento_projeto.md",
+          "adicionadas": "72",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/documento_projeto.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/README.md",
+          "adicionadas": "29",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/api.py.txt",
+          "adicionadas": "316",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/comandos.json",
+          "adicionadas": "135",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/complexidade.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/complexidade.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/coverage.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/coverage.xml",
+          "adicionadas": "595",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/formato.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/formato.txt.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/halstead.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/halstead.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/.gitignore",
+          "adicionadas": "2",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/class_index.html",
+          "adicionadas": "748",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/coverage_html_cb_c74880ea.js",
+          "adicionadas": "778",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/favicon_32_cb_c827f16f.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/function_index.html",
+          "adicionadas": "1543",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/index.html",
+          "adicionadas": "241",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/keybd_closed_cb_900cfef5.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/status.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/style_cb_0853b3de.css",
+          "adicionadas": "391",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9___init___py.html",
+          "adicionadas": "100",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_api_py.html",
+          "adicionadas": "415",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_config_py.html",
+          "adicionadas": "124",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_dominio_py.html",
+          "adicionadas": "310",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_main_py.html",
+          "adicionadas": "198",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_persistencia_py.html",
+          "adicionadas": "268",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_seguranca_py.html",
+          "adicionadas": "140",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/htmlcov/z_0fe692e10de9a2f9_servico_py.html",
+          "adicionadas": "220",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/inventario.json",
+          "adicionadas": "197",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/junit.xml",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/manutenibilidade.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/manutenibilidade.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/pylint.json",
+          "adicionadas": "15",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/pylint.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/pytest.txt",
+          "adicionadas": "22",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/pytest.txt.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/resumo.json",
+          "adicionadas": "95",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/ruff.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/ruff.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/tamanho.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/antes/tamanho.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/componentes_1.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/componentes_1.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/contribuicoes_individuais_1.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/contribuicoes_individuais_1.txt",
+          "adicionadas": "20",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_1.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_1.txt",
+          "adicionadas": "56",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_2.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_2.txt",
+          "adicionadas": "30",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_3.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_3.txt",
+          "adicionadas": "39",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_4.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/documento_projeto_4.txt",
+          "adicionadas": "9",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/historico_contribuicoes_git_1.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/historico_contribuicoes_git_1.txt",
+          "adicionadas": "56",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/manifesto.json",
+          "adicionadas": "73",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/relatorio_qualidade_1.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/relatorio_qualidade_1.txt",
+          "adicionadas": "65",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/relatorio_qualidade_2.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/relatorio_qualidade_2.txt",
+          "adicionadas": "54",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/documentos/verificacao.json",
+          "adicionadas": "31",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/comandos.json",
+          "adicionadas": "135",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/complexidade.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/complexidade.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/coverage.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/coverage.xml",
+          "adicionadas": "599",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/formato.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/formato.txt.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/halstead.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/halstead.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/.gitignore",
+          "adicionadas": "2",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/class_index.html",
+          "adicionadas": "748",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/coverage_html_cb_c74880ea.js",
+          "adicionadas": "778",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/favicon_32_cb_c827f16f.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/function_index.html",
+          "adicionadas": "1573",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/index.html",
+          "adicionadas": "241",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/keybd_closed_cb_900cfef5.png",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/status.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/style_cb_0853b3de.css",
+          "adicionadas": "391",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9___init___py.html",
+          "adicionadas": "100",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_api_py.html",
+          "adicionadas": "420",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_config_py.html",
+          "adicionadas": "124",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_dominio_py.html",
+          "adicionadas": "310",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_main_py.html",
+          "adicionadas": "198",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_persistencia_py.html",
+          "adicionadas": "268",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_seguranca_py.html",
+          "adicionadas": "140",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/htmlcov/z_0fe692e10de9a2f9_servico_py.html",
+          "adicionadas": "220",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/inventario.json",
+          "adicionadas": "199",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/junit.xml",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/manutenibilidade.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/manutenibilidade.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/pylint.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/pylint.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/pytest.txt",
+          "adicionadas": "22",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/pytest.txt.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/resumo.json",
+          "adicionadas": "96",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/ruff.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/ruff.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/tamanho.json",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/final/tamanho.json.stderr.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/0ebf39cb34c4_alteracoes.txt",
+          "adicionadas": "8",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/1c14541fb0b1_alteracoes.txt",
+          "adicionadas": "9",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/8a26fa916e9b_alteracoes.txt",
+          "adicionadas": "9",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/arquivos_versionados.txt",
+          "adicionadas": "26",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/autores.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/commits.txt",
+          "adicionadas": "3",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/contagem.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/log.txt",
+          "adicionadas": "32",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/ramo.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/referencias.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/reflog.txt",
+          "adicionadas": "6",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/remotos.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/resumo.json",
+          "adicionadas": "293",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git/status.txt",
+          "adicionadas": "4",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/arquivos_versionados.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/autores.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/contagem.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/log.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/ramo.txt",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/referencias.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/reflog.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/remotos.txt",
+          "adicionadas": "0",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/resumo.json",
+          "adicionadas": "95",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/git_inicial/status.txt",
+          "adicionadas": "13",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/http/demonstracao_http.json",
+          "adicionadas": "216",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/evidencias/http/servidor_http.txt",
+          "adicionadas": "16",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/fontes.md",
+          "adicionadas": "38",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/historico_contribuicoes_git.md",
+          "adicionadas": "35",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/historico_contribuicoes_git.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/openapi.json",
+          "adicionadas": "1928",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/projeto.md",
+          "adicionadas": "4",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/projeto.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/qualidade.md",
+          "adicionadas": "4",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/qualidade.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/relatorio_qualidade.md",
+          "adicionadas": "108",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/relatorio_qualidade.pdf",
+          "adicionadas": "-",
+          "removidas": "-"
+        },
+        {
+          "arquivo": "docs/requisitos.md",
+          "adicionadas": "49",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/roteiro_video.md",
+          "adicionadas": "28",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "docs/validacao.md",
+          "adicionadas": "25",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "operacao/colaboracao.md",
+          "adicionadas": "21",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "scripts/gerar_documentos.py",
+          "adicionadas": "1",
+          "removidas": "1"
         }
       ]
     }

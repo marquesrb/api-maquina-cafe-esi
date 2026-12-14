@@ -1,6 +1,9 @@
-1c14541 refs/heads/main@{0}: commit: Registra testes e automacao da avaliacao de qualidade
-1c14541 HEAD@{0}: commit: Registra testes e automacao da avaliacao de qualidade
-0ebf39c refs/heads/main@{1}: commit: Registra API REST, servicos e autenticacao de operador
-8a26fa9 refs/heads/main@{2}: commit (initial): Registra dominio e persistencia transacional da maquina
-0ebf39c HEAD@{1}: commit: Registra API REST, servicos e autenticacao de operador
-8a26fa9 HEAD@{2}: commit (initial): Registra dominio e persistencia transacional da maquina
+55675e3 refs/remotes/origin/main@{0}: update by push
+55675e3 refs/heads/main@{0}: commit: Consolida documentacao academica, UML e evidencias verificadas
+55675e3 HEAD@{0}: commit: Consolida documentacao academica, UML e evidencias verificadas
+1c14541 refs/heads/main@{1}: commit: Registra testes e automacao da avaliacao de qualidade
+1c14541 HEAD@{1}: commit: Registra testes e automacao da avaliacao de qualidade
+0ebf39c refs/heads/main@{2}: commit: Registra API REST, servicos e autenticacao de operador
+8a26fa9 refs/heads/main@{3}: commit (initial): Registra dominio e persistencia transacional da maquina
+0ebf39c HEAD@{2}: commit: Registra API REST, servicos e autenticacao de operador
+8a26fa9 HEAD@{3}: commit (initial): Registra dominio e persistencia transacional da maquina

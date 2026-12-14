@@ -82,6 +82,7 @@ def main():
                 "alteracoes": arquivos,
             }
         )
+    executar("autores.txt", ["log", "--all", "--format=%aN <%aE>"])
     autores = sorted({c["autor"] for c in commits})
     rastreados = executar("arquivos_versionados.txt", ["ls-files"])
     executar("status.txt", ["status", "--short", "--untracked-files=normal"])

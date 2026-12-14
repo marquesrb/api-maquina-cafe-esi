@@ -1,5 +1,5 @@
 {
-  "executado_em_utc": "2026-12-14T00:22:18.095090+00:00",
+  "executado_em_utc": "2026-12-14T00:25:11.022994+00:00",
   "python": "3.12.6",
   "plataforma": "Windows-10-10.0.19045-SP0",
   "codigos_saida": {
@@ -41,7 +41,7 @@
     "tests/integracao/test_persistencia.py": "fc3ba8b18e284cba5ffa4a7ab29cd449c296a35c17b268516fcaf2b8667bd155",
     "tests/unitarios/test_config.py": "a9580fe348e90794828cbd26a77ada50182ff9a294513b711a832b8e4ae198fb",
     "tests/unitarios/test_dominio.py": "48ae65d6d9280bbc8e8ef7c10ee365b01742e3c86ed713c250d54bf8ae9802da",
-    "scripts/auditar_git.py": "508d71fdd560ab4e3d43f658ad25cd69424f62ed5e5d1fcc437243096d7b97a8",
+    "scripts/auditar_git.py": "1625c9cc140a3eb46922a7f7842e7e0f37b6a89990a0f6c3bf3e9375f537a16a",
     "scripts/auditar_qualidade.py": "f1382d31858924f017b410c97f156212b838e14dc84c76bf72091e7e8a5689c7",
     "scripts/demonstrar.py": "675818edea5cc90823198c1d05d55648cba734657ab04c969f6fa7f92686672c",
     "scripts/gerar_documentos.py": "f7592b1b39deba63f15dac2edbdaae08151a99beaa6fa39349385adbf5a92709",

@@ -1,3 +1,4 @@
 8a26fa916e9b0ea9990056e3f242222bc416ce31Beatriz Marques Ramos Bezerra48970078+marquesrb@users.noreply.github.com2026-12-13T21:18:20-03:00Registra dominio e persistencia transacional da maquina
 0ebf39cb34c4dd2b8e9894cdf0149eb24e931dc4Beatriz Marques Ramos Bezerra48970078+marquesrb@users.noreply.github.com2026-12-13T21:18:20-03:00Registra API REST, servicos e autenticacao de operador
 1c14541fb0b1dd2e6817b2ea769362c1a657803fBeatriz Marques Ramos Bezerra48970078+marquesrb@users.noreply.github.com2026-12-13T21:19:44-03:00Registra testes e automacao da avaliacao de qualidade
+55675e3b5d41f93e8b67e883b78adee8405b7007Beatriz Marques Ramos Bezerra48970078+marquesrb@users.noreply.github.com2026-12-13T21:24:04-03:00Consolida documentacao academica, UML e evidencias verificadas

@@ -19,4 +19,4 @@ Coverage HTML written to dir C:\Users\user\Desktop\ESI\docs\evidencias\final\htm
 Coverage XML written to file C:\Users\user\Desktop\ESI\docs\evidencias\final\coverage.xml
 Coverage JSON written to file C:\Users\user\Desktop\ESI\docs\evidencias\final\coverage.json
 Required test coverage of 75% reached. Total coverage: 100.00%
-122 passed in 12.65s
+122 passed in 14.09s

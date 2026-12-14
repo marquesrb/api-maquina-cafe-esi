@@ -7,7 +7,7 @@ Engenharia de Sistemas de Informação · Sistemas de Informação · EACH-USP
 A avaliação verifica a qualidade da implementação das regras RN01–RN12 e o atendimento ao mínimo
 de 75% de cobertura estabelecido no enunciado, páginas 4–5. Foram inspecionados os oito módulos
 Python e o esquema SQL da aplicação, executados todos os testes existentes e comparadas medições
-anteriores e posteriores à refatoração. A execução final ocorreu em 13/12/2026, 21:22 (UTC-3) , com Python
+anteriores e posteriores à refatoração. A execução final ocorreu em 13/12/2026, 21:25 (UTC-3) , com Python
 3.12.6 e Windows. Os comandos, versões, códigos de saída e resumos SHA-256 dos
 arquivos avaliados constam em `evidencias/final/`.
 
