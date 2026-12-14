@@ -7,5 +7,4 @@ a assistência do Codex e os limites da evidência de versionamento são explici
 
 O [relatório do histórico real de contribuições](historico_contribuicoes_git.md) distingue
 a ausência inicial de commits dos registros por etapas criados posteriormente, com datas
-reais. A presença dos arquivos e seus registros não é apresentada como prova de autoria
-manual de todo o código.
+reais.

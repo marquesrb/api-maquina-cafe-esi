@@ -11,5 +11,11 @@
     "contribuicoes_individuais_1.png",
     "historico_contribuicoes_git_1.png"
   ],
-  "resultado": "Nao foram observados textos cortados, sobreposicoes ou dependencias sem correspondencia com o codigo. Diagramas e legendas cabem em uma pagina."
+  "resultado": "Nao foram observados textos cortados, sobreposicoes ou dependencias sem correspondencia com o codigo. Diagramas e legendas cabem em uma pagina.",
+  "ultima_revisao_documental": {
+    "arquivo": "docs/contribuicoes_individuais.pdf",
+    "sha256": "3190ba73b1c46487699444d0367bbb4fb7a7a2a8a26f79d949df93276d2637fc",
+    "paginas": 1,
+    "resultado": "PDF atualizado a partir do Markdown editado pela usuaria; pagina renderizada conferida visualmente, sem sobreposicoes ou cortes."
+  }
 }
