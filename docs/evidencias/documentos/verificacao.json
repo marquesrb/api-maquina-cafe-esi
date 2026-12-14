@@ -1,0 +1,31 @@
+{
+  "pdfs": [
+    {
+      "arquivo": "docs/relatorio_qualidade.pdf",
+      "paginas": 2,
+      "texto_fora_pagina": 0
+    },
+    {
+      "arquivo": "docs/documento_projeto.pdf",
+      "paginas": 4,
+      "texto_fora_pagina": 0
+    },
+    {
+      "arquivo": "docs/contribuicoes_individuais.pdf",
+      "paginas": 1,
+      "texto_fora_pagina": 0
+    },
+    {
+      "arquivo": "docs/historico_contribuicoes_git.pdf",
+      "paginas": 1,
+      "texto_fora_pagina": 0
+    },
+    {
+      "arquivo": "docs/diagramas/componentes.pdf",
+      "paginas": 1,
+      "texto_fora_pagina": 0
+    }
+  ],
+  "links_quebrados": [],
+  "hashes_fontes_conferidos": 22
+}

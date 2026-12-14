@@ -252,7 +252,7 @@ def exportar(markdown, maximo, compacto=False):
         elif linha.startswith("!["):
             caminho = re.search(r"\]\(([^)]+)\)", linha)[1]
             imagem = Image(str(markdown.parent / caminho))
-            escala = min(largura / imagem.imageWidth, 660 / imagem.imageHeight)
+            escala = min(largura / imagem.imageWidth, 550 / imagem.imageHeight)
             imagem.drawWidth = imagem.imageWidth * escala
             imagem.drawHeight = imagem.imageHeight * escala
             elementos.extend([Spacer(1, 8), imagem, Spacer(1, 9)])

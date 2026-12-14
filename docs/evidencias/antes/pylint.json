@@ -1,0 +1,15 @@
+[
+    {
+        "type": "refactor",
+        "module": "maquina_cafe.api",
+        "obj": "registrar_rotas",
+        "line": 199,
+        "column": 0,
+        "endLine": 199,
+        "endColumn": 19,
+        "path": "src\\maquina_cafe\\api.py",
+        "symbol": "too-many-locals",
+        "message": "Too many local variables (17/15)",
+        "message-id": "R0914"
+    }
+]

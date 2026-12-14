@@ -1,0 +1,73 @@
+[
+  {
+    "arquivo": "docs/relatorio_qualidade.pdf",
+    "paginas": 2,
+    "sha256": "e16015fdf07dfcc94ecb12e1e4308e662c1597e08ecd69c87027c0b1fa5a049f",
+    "previews": [
+      {
+        "pagina": 1,
+        "imagem": "docs/evidencias/documentos/relatorio_qualidade_1.png"
+      },
+      {
+        "pagina": 2,
+        "imagem": "docs/evidencias/documentos/relatorio_qualidade_2.png"
+      }
+    ]
+  },
+  {
+    "arquivo": "docs/documento_projeto.pdf",
+    "paginas": 4,
+    "sha256": "d90c7add746c7c7b9b0195c2c3fa777ee1554fd123613b083db38634b4b947c5",
+    "previews": [
+      {
+        "pagina": 1,
+        "imagem": "docs/evidencias/documentos/documento_projeto_1.png"
+      },
+      {
+        "pagina": 2,
+        "imagem": "docs/evidencias/documentos/documento_projeto_2.png"
+      },
+      {
+        "pagina": 3,
+        "imagem": "docs/evidencias/documentos/documento_projeto_3.png"
+      },
+      {
+        "pagina": 4,
+        "imagem": "docs/evidencias/documentos/documento_projeto_4.png"
+      }
+    ]
+  },
+  {
+    "arquivo": "docs/historico_contribuicoes_git.pdf",
+    "paginas": 1,
+    "sha256": "bee1a961a77da18c6a1a5f2f479b4fd4dec3d4c764a81e64de8bcff63c3127ca",
+    "previews": [
+      {
+        "pagina": 1,
+        "imagem": "docs/evidencias/documentos/historico_contribuicoes_git_1.png"
+      }
+    ]
+  },
+  {
+    "arquivo": "docs/contribuicoes_individuais.pdf",
+    "paginas": 1,
+    "sha256": "0dab24f978e1026d5657f54e7c0842794ed40c6d518a55e8835ec532ed6705de",
+    "previews": [
+      {
+        "pagina": 1,
+        "imagem": "docs/evidencias/documentos/contribuicoes_individuais_1.png"
+      }
+    ]
+  },
+  {
+    "arquivo": "docs/diagramas/componentes.pdf",
+    "paginas": 1,
+    "sha256": "b68b1d0875b41e055ba907b1379956514fd36399ba726fde1e8c786d31de4e1b",
+    "previews": [
+      {
+        "pagina": 1,
+        "imagem": "docs/evidencias/documentos/componentes_1.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+........................................................................ [ 59%]
+..................................................                       [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.12.6-final-0 _______________
+
+Name                               Stmts   Miss Branch BrPart    Cover   Missing
+--------------------------------------------------------------------------------
+src\maquina_cafe\__init__.py           0      0      0      0  100.00%
+src\maquina_cafe\api.py              165      0      6      0  100.00%
+src\maquina_cafe\config.py            18      0      2      0  100.00%
+src\maquina_cafe\dominio.py          133      0     32      0  100.00%
+src\maquina_cafe\main.py              42      0      0      0  100.00%
+src\maquina_cafe\persistencia.py      76      0      4      0  100.00%
+src\maquina_cafe\seguranca.py         33      0      4      0  100.00%
+src\maquina_cafe\servico.py           79      0     10      0  100.00%
+--------------------------------------------------------------------------------
+TOTAL                                546      0     58      0  100.00%
+Coverage HTML written to dir C:\Users\user\Desktop\ESI\docs\evidencias\final\htmlcov
+Coverage XML written to file C:\Users\user\Desktop\ESI\docs\evidencias\final\coverage.xml
+Coverage JSON written to file C:\Users\user\Desktop\ESI\docs\evidencias\final\coverage.json
+Required test coverage of 75% reached. Total coverage: 100.00%
+122 passed in 12.65s

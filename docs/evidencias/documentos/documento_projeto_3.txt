@@ -1,0 +1,39 @@
+EACH-USP | Engenharia de Sistemas de Informação | Máquina de café
+3
+State: alternativa considerada e solução adotada
+O problema concreto é que a aceitação de pedidos, a manutenção e a conclusão dependem do estado atual e
+do contador de preparos. O padrão State poderia delegar o comportamento a objetos específicos de cada
+estado, evitando que novas variações ampliassem as condicionais de uma classe central.
+Foi adotada uma solução mais simples: Estado enumera quatro estados fixos, e Maquina, em dominio.py, concentra
+as guardas e transições nos métodos exigir_pronta, pedir, concluir_vencido, cancelar, manutencao e limpar.
+ServicoMaquina._operar fornece o instante e coordena a atualização. Não há hierarquia de estados nem
+delegação polimórfica, portanto não se caracteriza uma implementação de State.
+Essa escolha reduz classes e indireções em operações curtas, mantendo o comportamento observável em
+testes de fronteiras e estados. O custo é modificar a classe Maquina quando surgem estados ou transições. A
+complexidade ciclomática máxima medida é 6 em manutencao; sua evolução deve ser acompanhada caso o
+domínio cresça. Classes de estado seriam justificadas por comportamentos mais extensos ou variáveis. A
+alternativa é compatível com a exigência das páginas 4–5 do enunciado, que admite justificar a solução simples.
+6. Princípios aplicados, benefícios e limitações
+A separação entre transporte, coordenação, regras e SQL favorece coesão e responsabilidade única, princípio
+de SOLID observável nas funções de rota e nos componentes especializados. Maquina e Estoque aplicam o
+princípio GRASP Information Expert ao decidir sobre os dados que detêm. O acoplamento é reduzido pela
+ausência de imports FastAPI e sqlite3 no domínio, mas não é eliminado: ErroNegocio contém metadado de status
+HTTP e o serviço depende da persistência concreta. Não se reivindica inversão completa de dependências nem
+aplicação integral de SOLID.
+Centavos inteiros evitam arredondamentos no cálculo de negócio, e cada pedido conserva o preço cobrado.
+Relatórios incluem somente pedidos concluídos no intervalo [início, fim), com datas normalizadas para UTC. O
+cardápio informa disponibilidade pela receita sem açúcar e um copo; o açúcar é validado na compra. Crédito só
+é inserido em PRONTA, evitando ultrapassar seu teto após reembolso. Essas são decisões explícitas da
+solução.
+SQLite serializa também consultas de negócio para permitir reconciliação segura, limitando paralelismo. Tokens
+são guardados por resumo SHA-256 em memória, expiram após uma hora e são perdidos no reinício; a
+execução utiliza um único processo. O relógio injetável permite testes determinísticos, mas o sistema não
+contém agendamento autônomo nem gerenciamento de uma frota.
+7. Conclusão
+A arquitetura separa as responsabilidades exigidas pelo enunciado e mantém as regras verificáveis sem
+infraestrutura adicional. Repository isola o acesso a dados, enquanto a alternativa a State é proporcional aos
+quatro estados existentes. As decisões favorecem compreensão e consistência transacional, com limites
+explícitos de escalabilidade e autenticação local. O relatório de qualidade apresenta os resultados medidos; a
+Figura 1 sintetiza as dependências efetivamente implementadas.
+Referência: EACH-USP. Projeto da disciplina de Engenharia de Sistemas de Informação: API REST de uma
+máquina de café, pp. 1–5.

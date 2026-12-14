@@ -1,0 +1,9 @@
+184	0	scripts/auditar_git.py
+199	0	scripts/auditar_qualidade.py
+372	0	scripts/gerar_documentos.py
+11	0	scripts/verificar.py
+55	0	tests/conftest.py
+261	0	tests/integracao/test_api.py
+98	0	tests/integracao/test_persistencia.py
+26	0	tests/unitarios/test_config.py
+186	0	tests/unitarios/test_dominio.py

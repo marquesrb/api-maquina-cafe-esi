@@ -1,0 +1,54 @@
+EACH-USP | Engenharia de Sistemas de Informação | Máquina de café
+2
+3. Cobertura e análise estática
+A cobertura inclui todo o pacote src/maquina_cafe, sem exclusões de linhas; testes, bibliotecas e scripts auxiliares não
+integram seu denominador. A métrica combinada é a razão entre linhas e destinos de desvios cobertos e o total desses
+elementos. Linhas e desvios são também apresentados separadamente.
+Indicador
+Resultado final
+Linhas executáveis cobertas
+546/546 — 100,00%
+Destinos de desvios cobertos
+58/58 — 100,00%
+Cobertura combinada / mínimo exigido
+100,00% / 75,00% — atendido
+Linhas excluídas / desvios parciais
+0 / 0
+Ruff: achados / falhas de formato
+0 / 0
+Pylint: indícios nas regras selecionadas
+0
+Pylint: duplicações R0801
+0 ; limiar configurado de seis linhas similares
+Complexidade ciclomática: média / máxima
+1,77 / 6 , em 177 blocos Radon
+Tamanho do pacote Python
+988 linhas físicas; 786 de código; 661 lógicas
+Índice de manutenibilidade, módulos com código
+26,33 –61,37, escala 0–100; todos na faixa A do Radon
+As regras Pylint selecionadas verificam duplicação, excesso de argumentos, variáveis locais, ramos, instruções e
+aninhamento. A similaridade usa o pré-processamento padrão da ferramenta e não equivale a uma porcentagem global de
+código duplicado. A média ciclomática inclui classes, funções, métodos e funções internas reportados pelo Radon. O
+máximo, 6, ocorre em Maquina.manutencao; o método permanece pequeno, mas concentra as guardas de transição. O
+índice de manutenibilidade é um indicador heurístico: sua faixa A não equivale a certificação. Métricas Halstead por módulo
+e função foram preservadas em halstead.json; suas estimativas de esforço e defeitos não são tratadas como tempos ou
+falhas observados.
+4. Problemas identificados e correções
+O Pylint identificou inicialmente o indício R0914 em api.py: registrar_rotas reunia 17 variáveis locais, acima do limite
+padrão de 15. O registro foi dividido em _registrar_cliente e _registrar_operador, mantendo registrar_rotas como
+composição dos dois grupos. A alteração reduziu a concentração de responsabilidades e preservou as 14 operações HTTP
+e seus contratos. Após a refatoração, os 122 testes voltaram a passar e o achado deixou de ocorrer, sem desativar a regra.
+As evidências em evidencias/antes/ e evidencias/final/ permitem comparar as versões.
+A documentação anterior apresentava PDFs e Markdown com conteúdos diferentes, nomes de entrega divergentes e
+instruções operacionais no arquivo de contribuições. Foram unificados os textos editáveis e os PDFs gerados, atualizados
+os nomes e links, e separadas as orientações operacionais. Essas correções documentais não representam
+funcionalidades adicionais. Não foi observada falha funcional nos cenários executados.
+5. Conclusão
+Os resultados sustentam a adequação da implementação ao escopo de uma máquina local: testes aprovados, persistência
+e concorrência verificadas, cobertura superior ao piso e ausência de achados nas regras estáticas selecionadas após a
+correção. Cobertura elevada não comprova ausência de defeitos. Não foram medidos mutação, MC/DC, carga sustentada
+ou segurança ofensiva. Permanecem como limitações de projeto a serialização de operações SQLite e as sessões de
+operador em memória, que exigem novo login após reinício e execução em um único processo.
+Referência: EACH-USP, enunciado “API REST de uma máquina de café”, pp. 4–5. Evidências:
+evidencias/final/resumo.json, junit.xml, coverage.json, pylint.json, ruff.json e
+evidencias/http/demonstracao_http.json.

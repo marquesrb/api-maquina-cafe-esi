@@ -1,0 +1,135 @@
+[
+  {
+    "comando": [
+      "python",
+      "-m",
+      "pytest",
+      "--cov=maquina_cafe",
+      "--cov-branch",
+      "--cov-fail-under=75",
+      "--cov-report=term-missing",
+      "--cov-report=json:C:\\Users\\user\\Desktop\\ESI\\docs\\evidencias\\final\\coverage.json",
+      "--cov-report=xml:C:\\Users\\user\\Desktop\\ESI\\docs\\evidencias\\final\\coverage.xml",
+      "--cov-report=html:C:\\Users\\user\\Desktop\\ESI\\docs\\evidencias\\final\\htmlcov",
+      "--junitxml=C:\\Users\\user\\Desktop\\ESI\\docs\\evidencias\\final\\junit.xml",
+      "-q"
+    ],
+    "inicio_utc": "2026-12-14T00:21:56.769403+00:00",
+    "fim_utc": "2026-12-14T00:22:12.311083+00:00",
+    "codigo_saida": 0,
+    "stdout": "pytest.txt",
+    "stderr": "pytest.txt.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "ruff",
+      "check",
+      "src",
+      "tests",
+      "scripts",
+      "--output-format=json"
+    ],
+    "inicio_utc": "2026-12-14T00:22:12.311083+00:00",
+    "fim_utc": "2026-12-14T00:22:12.442245+00:00",
+    "codigo_saida": 0,
+    "stdout": "ruff.json",
+    "stderr": "ruff.json.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "src",
+      "tests",
+      "scripts"
+    ],
+    "inicio_utc": "2026-12-14T00:22:12.442245+00:00",
+    "fim_utc": "2026-12-14T00:22:12.630057+00:00",
+    "codigo_saida": 0,
+    "stdout": "formato.txt",
+    "stderr": "formato.txt.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "pylint",
+      "--disable=all",
+      "--enable=duplicate-code,too-many-branches,too-many-statements,too-many-nested-blocks,too-many-arguments,too-many-locals",
+      "--min-similarity-lines=6",
+      "--persistent=no",
+      "--output-format=json",
+      "src/maquina_cafe"
+    ],
+    "inicio_utc": "2026-12-14T00:22:12.630057+00:00",
+    "fim_utc": "2026-12-14T00:22:16.895355+00:00",
+    "codigo_saida": 0,
+    "stdout": "pylint.json",
+    "stderr": "pylint.json.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "radon",
+      "cc",
+      "src/maquina_cafe",
+      "-j"
+    ],
+    "inicio_utc": "2026-12-14T00:22:16.895355+00:00",
+    "fim_utc": "2026-12-14T00:22:17.195507+00:00",
+    "codigo_saida": 0,
+    "stdout": "complexidade.json",
+    "stderr": "complexidade.json.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "radon",
+      "raw",
+      "src/maquina_cafe",
+      "-j"
+    ],
+    "inicio_utc": "2026-12-14T00:22:17.195507+00:00",
+    "fim_utc": "2026-12-14T00:22:17.495100+00:00",
+    "codigo_saida": 0,
+    "stdout": "tamanho.json",
+    "stderr": "tamanho.json.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "radon",
+      "mi",
+      "src/maquina_cafe",
+      "-j"
+    ],
+    "inicio_utc": "2026-12-14T00:22:17.495100+00:00",
+    "fim_utc": "2026-12-14T00:22:17.819541+00:00",
+    "codigo_saida": 0,
+    "stdout": "manutenibilidade.json",
+    "stderr": "manutenibilidade.json.stderr.txt"
+  },
+  {
+    "comando": [
+      "python",
+      "-m",
+      "radon",
+      "hal",
+      "src/maquina_cafe",
+      "-j"
+    ],
+    "inicio_utc": "2026-12-14T00:22:17.819541+00:00",
+    "fim_utc": "2026-12-14T00:22:18.085083+00:00",
+    "codigo_saida": 0,
+    "stdout": "halstead.json",
+    "stderr": "halstead.json.stderr.txt"
+  }
+]

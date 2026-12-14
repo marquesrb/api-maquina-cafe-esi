@@ -1,0 +1,21 @@
+@startuml
+!pragma layout smetana
+title Estados da máquina
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+[*] --> PRONTA : primeira inicialização
+PRONTA --> PREPARANDO : pedido aceito / debitar e consumir
+PREPARANDO --> PRONTA : cancelamento / reembolsar sem repor estoque
+PREPARANDO --> PRONTA : conclusão [contador + 1 < 30] / incrementar
+PREPARANDO --> AGUARDANDO_LIMPEZA : conclusão [contador + 1 >= 30] / incrementar
+PRONTA --> MANUTENCAO : operador entra
+AGUARDANDO_LIMPEZA --> MANUTENCAO : operador entra
+MANUTENCAO --> PRONTA : operador sai [contador < 30]
+MANUTENCAO --> AGUARDANDO_LIMPEZA : operador sai [contador >= 30]
+MANUTENCAO : limpeza / contador = 0
+MANUTENCAO : reabastecimento / respeitar capacidade
+note bottom of PREPARANDO
+  A conclusão é reconciliada no início de cada operação da máquina.
+  O instante efetivo é a previsão de término persistida.
+end note
+@enduml

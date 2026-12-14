@@ -1,0 +1,4 @@
+ M scripts/gerar_documentos.py
+?? README.md
+?? docs/
+?? operacao/

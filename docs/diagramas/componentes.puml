@@ -1,0 +1,41 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam componentStyle uml2
+skinparam defaultFontName Arial
+skinparam defaultFontSize 14
+skinparam ArrowColor #526574
+skinparam componentBackgroundColor #F5F7F9
+skinparam componentBorderColor #526574
+skinparam databaseBackgroundColor #F5F7F9
+skinparam databaseBorderColor #526574
+skinparam nodesep 35
+skinparam ranksep 45
+top to bottom direction
+title API REST de uma máquina de café — componentes
+
+component "Composição\nmain.py\ncriar_app()" as Main
+component "Configuração\nconfig.py\nConfiguracao" as Config
+component "API / controllers\napi.py\nRotas e modelos HTTP\nregistrar_rotas()" as API
+component "Autenticação\nseguranca.py\nAutenticacao" as Auth
+component "Serviço\nservico.py\nServicoMaquina\nagora_utc()" as Servico
+component "Domínio\ndominio.py\nMaquina, Estoque\nProduto, Pedido, Reservatorio\nEstado, StatusPedido\nErroNegocio" as Dominio
+component "Persistência\n(Repository)\npersistencia.py; schema.sql\nRepositorioSQLite\nSessaoSQLite" as Repo
+database "SQLite\nmaquina; estoque\nprodutos; pedidos" as Banco
+
+Main ..> Config : lê
+Main ..> API : registra
+API ..> Auth : login / valida token
+API ..> Servico : casos de uso
+API ..> Dominio : tipos / respostas
+Auth ..> Config : credenciais
+Auth ..> Servico : relógio padrão
+Servico ..> Dominio : regras e transições
+Servico ..> Repo : transação / dados
+Repo ..> Dominio : mapeia entidades
+Repo ..> Banco : SQL parametrizado
+Main -[hidden]right-> Config
+API -[hidden]right-> Auth
+Servico -[hidden]right-> Dominio
+Repo -[hidden]right-> Banco
+@enduml

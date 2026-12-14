@@ -1,0 +1,30 @@
+EACH-USP | Engenharia de Sistemas de Informação | Máquina de café
+2
+4. Modelagem dos estados e consistência
+Estado distingue PRONTA, PREPARANDO, AGUARDANDO_LIMPEZA e MANUTENCAO. Uma compra aceita
+passa de PRONTA a PREPARANDO, debitando crédito e consumindo ingredientes e um copo. Cancelar
+durante o preparo retorna a PRONTA e reembolsa o preço histórico, sem recompor estoque. A conclusão
+retorna a PRONTA ou, na 30ª conclusão desde a limpeza, a AGUARDANDO_LIMPEZA. A manutenção admite
+entrada a partir de PRONTA ou AGUARDANDO_LIMPEZA; a saída considera o contador. A limpeza zera o
+contador e mantém MANUTENCAO até a saída explícita. O troco é permitido em todos os estados. Os estados
+do pedido, definidos separadamente em StatusPedido, são EM_PREPARO, CONCLUIDO e CANCELADO.
+ServicoMaquina._operar consulta o pedido ativo e reconcilia o prazo persistido antes da ação solicitada. Não há
+temporizador em segundo plano: a conclusão é materializada na primeira operação posterior ao prazo, inclusive
+após reinício. O horário efetivo da venda é a previsão de término. Cada operação inicia BEGIN IMMEDIATE antes da
+leitura e confirma conjuntamente pedido, crédito e estoque; exceções provocam rollback. Um índice único
+parcial impede dois pedidos em preparo. A inicialização insere apenas registros ausentes e preserva o estado
+existente.
+5. Decisões sobre padrões de projeto
+Repository: separação entre regras e armazenamento
+O problema concreto é persistir compras, estoque e crédito de modo consistente, sem inserir SQL nas rotas ou
+nas regras da máquina. O padrão Repository organiza o acesso por operações relativas ao domínio, enquanto o
+armazenamento permanece encapsulado. Na implementação, RepositorioSQLite.transacao, em persistencia.py,
+fornece uma SessaoSQLite, cujos métodos incluem maquina, produto, pedido, salvar_maquina e salvar_pedido.
+ServicoMaquina, em servico.py, utiliza essas operações; não executa SQL. A identificação do padrão decorre
+dessa separação efetiva de comportamento.
+Os benefícios são a localização das consultas, o isolamento do mapeamento entre linhas e entidades e a
+delimitação uniforme das transações. O custo é manter manualmente o SQL e o mapeamento, além de duas
+classes de persistência. A abstração é concreta: o serviço conhece os tipos SQLite, e substituir o banco exige
+adaptar essa dependência. Uma interface abstrata e um ORM foram dispensados diante da existência de uma
+única implementação de armazenamento. O contexto transacional coordena commit e rollback; não existe uma
+classe adicional denominada UnitOfWork.

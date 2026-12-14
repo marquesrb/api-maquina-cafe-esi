@@ -1,0 +1,293 @@
+{
+  "executado_em_utc": "2026-12-14T00:22:53.595033+00:00",
+  "commits": 3,
+  "autores": [
+    "Beatriz Marques Ramos Bezerra"
+  ],
+  "arquivos_versionados": 26,
+  "remotos": [
+    "origin"
+  ],
+  "ramo": "main",
+  "comandos": [
+    {
+      "comando": [
+        "git",
+        "rev-list",
+        "--all",
+        "--count"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "contagem.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "log",
+        "--all",
+        "--reverse",
+        "--date=iso-strict",
+        "--format=%H%x09%aN%x09%aE%x09%ad%x09%s",
+        "--numstat"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "log.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "log",
+        "--all",
+        "--reverse",
+        "--format=%H%x1f%aN%x1f%aE%x1f%aI%x1f%s"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "commits.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "show",
+        "--format=",
+        "--numstat",
+        "8a26fa916e9b0ea9990056e3f242222bc416ce31"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "8a26fa916e9b_alteracoes.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "show",
+        "--format=",
+        "--numstat",
+        "0ebf39cb34c4dd2b8e9894cdf0149eb24e931dc4"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "0ebf39cb34c4_alteracoes.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "show",
+        "--format=",
+        "--numstat",
+        "1c14541fb0b1dd2e6817b2ea769362c1a657803f"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "1c14541fb0b1_alteracoes.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "ls-files"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "arquivos_versionados.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "status",
+        "--short",
+        "--untracked-files=normal"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "status.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "show-ref"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "referencias.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "reflog",
+        "--all"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "reflog.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "remote"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "remotos.txt"
+    },
+    {
+      "comando": [
+        "git",
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "codigo_saida": 0,
+      "arquivo": "ramo.txt"
+    }
+  ],
+  "detalhes_commits": [
+    {
+      "sha": "8a26fa916e9b0ea9990056e3f242222bc416ce31",
+      "autor": "Beatriz Marques Ramos Bezerra",
+      "email": "48970078+marquesrb@users.noreply.github.com",
+      "data": "2026-12-13T21:18:20-03:00",
+      "assunto": "Registra dominio e persistencia transacional da maquina",
+      "alteracoes": [
+        {
+          "arquivo": ".env.example",
+          "adicionadas": "3",
+          "removidas": "0"
+        },
+        {
+          "arquivo": ".gitignore",
+          "adicionadas": "20",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "pyproject.toml",
+          "adicionadas": "43",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "requirements.lock",
+          "adicionadas": "44",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/__init__.py",
+          "adicionadas": "1",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/config.py",
+          "adicionadas": "25",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/dominio.py",
+          "adicionadas": "211",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/persistencia.py",
+          "adicionadas": "169",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/schema.sql",
+          "adicionadas": "33",
+          "removidas": "0"
+        }
+      ]
+    },
+    {
+      "sha": "0ebf39cb34c4dd2b8e9894cdf0149eb24e931dc4",
+      "autor": "Beatriz Marques Ramos Bezerra",
+      "email": "48970078+marquesrb@users.noreply.github.com",
+      "data": "2026-12-13T21:18:20-03:00",
+      "assunto": "Registra API REST, servicos e autenticacao de operador",
+      "alteracoes": [
+        {
+          "arquivo": "iniciar.ps1",
+          "adicionadas": "7",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "preparar.ps1",
+          "adicionadas": "17",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "scripts/demonstrar.py",
+          "adicionadas": "100",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "scripts/validar_http.py",
+          "adicionadas": "87",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/api.py",
+          "adicionadas": "321",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/main.py",
+          "adicionadas": "99",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/seguranca.py",
+          "adicionadas": "41",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "src/maquina_cafe/servico.py",
+          "adicionadas": "121",
+          "removidas": "0"
+        }
+      ]
+    },
+    {
+      "sha": "1c14541fb0b1dd2e6817b2ea769362c1a657803f",
+      "autor": "Beatriz Marques Ramos Bezerra",
+      "email": "48970078+marquesrb@users.noreply.github.com",
+      "data": "2026-12-13T21:19:44-03:00",
+      "assunto": "Registra testes e automacao da avaliacao de qualidade",
+      "alteracoes": [
+        {
+          "arquivo": "scripts/auditar_git.py",
+          "adicionadas": "184",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "scripts/auditar_qualidade.py",
+          "adicionadas": "199",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "scripts/gerar_documentos.py",
+          "adicionadas": "372",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "scripts/verificar.py",
+          "adicionadas": "11",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "tests/conftest.py",
+          "adicionadas": "55",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "tests/integracao/test_api.py",
+          "adicionadas": "261",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "tests/integracao/test_persistencia.py",
+          "adicionadas": "98",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "tests/unitarios/test_config.py",
+          "adicionadas": "26",
+          "removidas": "0"
+        },
+        {
+          "arquivo": "tests/unitarios/test_dominio.py",
+          "adicionadas": "186",
+          "removidas": "0"
+        }
+      ]
+    }
+  ]
+}

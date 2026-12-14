@@ -1,0 +1,96 @@
+{
+  "executado_em_utc": "2026-12-14T00:22:18.095090+00:00",
+  "python": "3.12.6",
+  "plataforma": "Windows-10-10.0.19045-SP0",
+  "codigos_saida": {
+    "pytest": 0,
+    "ruff": 0,
+    "formato": 0,
+    "pylint": 0,
+    "radon_cc": 0,
+    "radon_raw": 0,
+    "radon_mi": 0,
+    "radon_hal": 0
+  },
+  "versoes": {
+    "fastapi": "0.165.2",
+    "starlette": "1.10.0",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "pytest-cov": "7.1.0",
+    "coverage": "7.18.0",
+    "httpx2": "2.18.1",
+    "ruff": "0.17.6",
+    "radon": "6.0.1",
+    "pylint": "4.2.0",
+    "reportlab": "4.5.1",
+    "PyMuPDF": "1.28.2"
+  },
+  "sha256_fontes": {
+    "src/maquina_cafe/__init__.py": "3db2de5d7206aba589a546d10abf097c06fbe4571ae04f8a298ed4d67b82f4cd",
+    "src/maquina_cafe/api.py": "66adeca8b6500e9439237da6fa34c0a96d58528274043d05226e995ea2cac36e",
+    "src/maquina_cafe/config.py": "c5cb646b2f218ba7e36999a821cc102e454e884e8154fc41f5dcb3307056a652",
+    "src/maquina_cafe/dominio.py": "086b3554a567ade40875a8407346de8cc7d128e610aca5a7f807b7952b751dff",
+    "src/maquina_cafe/main.py": "8c303f7b51b84d3e76259d983b3dc63eed5e7ec4b0dab8f10af2710183bc2d91",
+    "src/maquina_cafe/persistencia.py": "914fea7f80f3673ffc9704f406f4925c77c71bfb8ef26d745b293a04aa172878",
+    "src/maquina_cafe/seguranca.py": "5832380bd5b7643e74beac59b521a084679dc609aeb465dadc0131dd4a9ff83b",
+    "src/maquina_cafe/servico.py": "7e7242e2cb4295953403b7118b664a11ea50743b19d82b0289f8d6d36bfe2f44",
+    "src/maquina_cafe/schema.sql": "b1612466f76f545d90d5e95d7d9df9d14985812ab36f597a9983f446060245ab",
+    "tests/conftest.py": "5c5e7a731c7daad72053f25bfbafbff2fe06ffd528b9dd0682a940aab3c7c112",
+    "tests/integracao/test_api.py": "9252bbd90e8a50f70de09fbce48358d46b9fa852dadf9ae6fc871e3203565cd0",
+    "tests/integracao/test_persistencia.py": "fc3ba8b18e284cba5ffa4a7ab29cd449c296a35c17b268516fcaf2b8667bd155",
+    "tests/unitarios/test_config.py": "a9580fe348e90794828cbd26a77ada50182ff9a294513b711a832b8e4ae198fb",
+    "tests/unitarios/test_dominio.py": "48ae65d6d9280bbc8e8ef7c10ee365b01742e3c86ed713c250d54bf8ae9802da",
+    "scripts/auditar_git.py": "508d71fdd560ab4e3d43f658ad25cd69424f62ed5e5d1fcc437243096d7b97a8",
+    "scripts/auditar_qualidade.py": "f1382d31858924f017b410c97f156212b838e14dc84c76bf72091e7e8a5689c7",
+    "scripts/demonstrar.py": "675818edea5cc90823198c1d05d55648cba734657ab04c969f6fa7f92686672c",
+    "scripts/gerar_documentos.py": "f7592b1b39deba63f15dac2edbdaae08151a99beaa6fa39349385adbf5a92709",
+    "scripts/validar_http.py": "297b8a8a1b5621235c8ed39a31fc4225c1716a77745fe96606f5cc135006b6bb",
+    "scripts/verificar.py": "643d558d183e1c02dcb5aefda336618c9689bd0fc9403eda88870484aa4c577a",
+    "pyproject.toml": "6a2a622f0ada78eca5ac22b92ab6040cb677200c369b77f78365388ab4f29367",
+    "requirements.lock": "21cd9bbd1076c7ddbfa2486dc12a592ac0508ab9e1d76e527ffaa8722cc250d6"
+  },
+  "cobertura": {
+    "covered_lines": 546,
+    "num_statements": 546,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100.00",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "percent_statements_covered": 100.0,
+    "percent_statements_covered_display": "100.00",
+    "num_branches": 58,
+    "num_partial_branches": 0,
+    "covered_branches": 58,
+    "missing_branches": 0,
+    "percent_branches_covered": 100.0,
+    "percent_branches_covered_display": "100.00"
+  },
+  "testes": 122,
+  "testes_por_tipo": {
+    "unitarios": {
+      "total": 69,
+      "falhas": 0,
+      "erros": 0,
+      "ignorados": 0
+    },
+    "integracao": {
+      "total": 53,
+      "falhas": 0,
+      "erros": 0,
+      "ignorados": 0
+    }
+  },
+  "complexidade_maxima": 6,
+  "blocos_radon": 177,
+  "complexidade_media": 1.7740112994350283,
+  "tamanho": {
+    "loc": 988,
+    "lloc": 661,
+    "sloc": 786
+  },
+  "mi_minimo": 26.33325650935906,
+  "mi_maximo": 100.0,
+  "pylint_achados": 0,
+  "duplicacoes_R0801": 0
+}

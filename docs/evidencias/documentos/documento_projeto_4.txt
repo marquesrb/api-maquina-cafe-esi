@@ -1,0 +1,9 @@
+EACH-USP | Engenharia de Sistemas de Informação | Máquina de café
+4
+Figura 1. Diagrama UML de componentes da implementação
+As setas tracejadas representam dependências UML, apontando do componente consumidor para o fornecedor.
+A visão agrupa classes do mesmo módulo e omite bibliotecas externas, detalhes internos e modelos individuais
+de transporte. main.py compõe os componentes indicados; a ligação de Autenticacao com o serviço refere-se
+apenas à função de relógio agora_utc. O banco recebe acesso exclusivamente pela persistência. A fonte editável
+é diagramas/componentes.puml; as versões SVG e PDF são fornecidas separadamente, em uma página. O
+diagrama comportamental complementar encontra-se em diagramas/estados.puml.

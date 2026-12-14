@@ -1,0 +1,216 @@
+{
+  "executado_em_utc": "2026-12-14T00:13:54.981001+00:00",
+  "base": "http://127.0.0.1:51889",
+  "chamadas": [
+    {
+      "metodo": "GET",
+      "rota": "/status",
+      "entrada": null,
+      "status_esperado": 200,
+      "status_obtido": 200,
+      "resposta": {
+        "estado": "PRONTA",
+        "credito": 0.0,
+        "preparosDesdeLimpeza": 0
+      }
+    },
+    {
+      "metodo": "GET",
+      "rota": "/produtos",
+      "entrada": null,
+      "status_esperado": 200,
+      "status_obtido": 200,
+      "resposta": [
+        {
+          "id": 1,
+          "nome": "Café expresso",
+          "preco": 4.0,
+          "tempoPreparo": 5,
+          "disponivel": true
+        },
+        {
+          "id": 2,
+          "nome": "Café longo",
+          "preco": 4.5,
+          "tempoPreparo": 8,
+          "disponivel": true
+        },
+        {
+          "id": 3,
+          "nome": "Café com leite",
+          "preco": 6.0,
+          "tempoPreparo": 10,
+          "disponivel": true
+        },
+        {
+          "id": 4,
+          "nome": "Cappuccino",
+          "preco": 6.5,
+          "tempoPreparo": 12,
+          "disponivel": true
+        },
+        {
+          "id": 5,
+          "nome": "Chocolate quente",
+          "preco": 7.0,
+          "tempoPreparo": 12,
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "metodo": "POST",
+      "rota": "/credito",
+      "entrada": {
+        "valor": 10
+      },
+      "status_esperado": 200,
+      "status_obtido": 200,
+      "resposta": {
+        "credito": 10.0
+      }
+    },
+    {
+      "metodo": "POST",
+      "rota": "/pedidos",
+      "entrada": {
+        "produtoId": 4,
+        "acucar": 2
+      },
+      "status_esperado": 201,
+      "status_obtido": 201,
+      "resposta": {
+        "id": 1,
+        "produtoId": 4,
+        "produto": "Cappuccino",
+        "acucar": 2,
+        "status": "EM_PREPARO",
+        "preco": 6.5,
+        "criadoEm": "2026-12-14T00:13:42.772076Z",
+        "previsaoTermino": "2026-12-14T00:13:54.772076Z",
+        "creditoRestante": 3.5
+      }
+    },
+    {
+      "metodo": "POST",
+      "rota": "/pedidos",
+      "entrada": {
+        "produtoId": 1,
+        "acucar": 0
+      },
+      "status_esperado": 409,
+      "status_obtido": 409,
+      "resposta": {
+        "erro": "MAQUINA_OCUPADA",
+        "mensagem": "A máquina está preparando outra bebida."
+      }
+    },
+    {
+      "metodo": "GET",
+      "rota": "/pedidos/1",
+      "entrada": null,
+      "status_esperado": 200,
+      "status_obtido": 200,
+      "resposta": {
+        "id": 1,
+        "produtoId": 4,
+        "produto": "Cappuccino",
+        "acucar": 2,
+        "status": "CONCLUIDO",
+        "preco": 6.5,
+        "criadoEm": "2026-12-14T00:13:42.772076Z",
+        "previsaoTermino": "2026-12-14T00:13:54.772076Z",
+        "concluidoEm": "2026-12-14T00:13:54.772076Z"
+      }
+    },
+    {
+      "metodo": "POST",
+      "rota": "/pedidos",
+      "entrada": {
+        "produtoId": 5,
+        "acucar": 0
+      },
+      "status_esperado": 402,
+      "status_obtido": 402,
+      "resposta": {
+        "erro": "CREDITO_INSUFICIENTE",
+        "mensagem": "Crédito insuficiente para esta bebida."
+      }
+    },
+    {
+      "metodo": "POST",
+      "rota": "/troco",
+      "entrada": null,
+      "status_esperado": 200,
+      "status_obtido": 200,
+      "resposta": {
+        "credito": 0.0,
+        "valorDevolvido": 3.5
+      }
+    },
+    {
+      "metodo": "GET",
+      "rota": "/operador/estoque",
+      "entrada": null,
+      "status_esperado": 401,
+      "status_obtido": 401,
+      "resposta": {
+        "erro": "NAO_AUTORIZADO",
+        "mensagem": "Token ausente ou inválido."
+      }
+    },
+    {
+      "metodo": "GET",
+      "rota": "/operador/estoque",
+      "entrada": null,
+      "status_esperado": 200,
+      "status_obtido": 200,
+      "resposta": {
+        "reservatorios": [
+          {
+            "item": "agua",
+            "atual": 1960,
+            "capacidade": 2000,
+            "unidade": "ml",
+            "nivelBaixo": false
+          },
+          {
+            "item": "cafe",
+            "atual": 492,
+            "capacidade": 500,
+            "unidade": "g",
+            "nivelBaixo": false
+          },
+          {
+            "item": "leite",
+            "atual": 900,
+            "capacidade": 1000,
+            "unidade": "ml",
+            "nivelBaixo": false
+          },
+          {
+            "item": "chocolate",
+            "atual": 395,
+            "capacidade": 400,
+            "unidade": "g",
+            "nivelBaixo": false
+          },
+          {
+            "item": "acucar",
+            "atual": 290,
+            "capacidade": 300,
+            "unidade": "g",
+            "nivelBaixo": false
+          },
+          {
+            "item": "copos",
+            "atual": 49,
+            "capacidade": 50,
+            "unidade": "unidades",
+            "nivelBaixo": false
+          }
+        ]
+      }
+    }
+  ]
+}

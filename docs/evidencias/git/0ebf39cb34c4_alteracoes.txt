@@ -1,0 +1,8 @@
+7	0	iniciar.ps1
+17	0	preparar.ps1
+100	0	scripts/demonstrar.py
+87	0	scripts/validar_http.py
+321	0	src/maquina_cafe/api.py
+99	0	src/maquina_cafe/main.py
+41	0	src/maquina_cafe/seguranca.py
+121	0	src/maquina_cafe/servico.py

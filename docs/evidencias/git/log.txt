@@ -1,0 +1,32 @@
+8a26fa916e9b0ea9990056e3f242222bc416ce31	Beatriz Marques Ramos Bezerra	48970078+marquesrb@users.noreply.github.com	2026-12-13T21:18:20-03:00	Registra dominio e persistencia transacional da maquina
+
+3	0	.env.example
+20	0	.gitignore
+43	0	pyproject.toml
+44	0	requirements.lock
+1	0	src/maquina_cafe/__init__.py
+25	0	src/maquina_cafe/config.py
+211	0	src/maquina_cafe/dominio.py
+169	0	src/maquina_cafe/persistencia.py
+33	0	src/maquina_cafe/schema.sql
+0ebf39cb34c4dd2b8e9894cdf0149eb24e931dc4	Beatriz Marques Ramos Bezerra	48970078+marquesrb@users.noreply.github.com	2026-12-13T21:18:20-03:00	Registra API REST, servicos e autenticacao de operador
+
+7	0	iniciar.ps1
+17	0	preparar.ps1
+100	0	scripts/demonstrar.py
+87	0	scripts/validar_http.py
+321	0	src/maquina_cafe/api.py
+99	0	src/maquina_cafe/main.py
+41	0	src/maquina_cafe/seguranca.py
+121	0	src/maquina_cafe/servico.py
+1c14541fb0b1dd2e6817b2ea769362c1a657803f	Beatriz Marques Ramos Bezerra	48970078+marquesrb@users.noreply.github.com	2026-12-13T21:19:44-03:00	Registra testes e automacao da avaliacao de qualidade
+
+184	0	scripts/auditar_git.py
+199	0	scripts/auditar_qualidade.py
+372	0	scripts/gerar_documentos.py
+11	0	scripts/verificar.py
+55	0	tests/conftest.py
+261	0	tests/integracao/test_api.py
+98	0	tests/integracao/test_persistencia.py
+26	0	tests/unitarios/test_config.py
+186	0	tests/unitarios/test_dominio.py

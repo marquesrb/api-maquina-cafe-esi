@@ -1,0 +1,199 @@
+[
+  {
+    "arquivo": "src/maquina_cafe/__init__.py",
+    "classes": [],
+    "funcoes": [],
+    "imports_internos": []
+  },
+  {
+    "arquivo": "src/maquina_cafe/api.py",
+    "classes": [
+      "Entrada",
+      "EntradaMonetaria",
+      "CreditoEntrada",
+      "PrecoEntrada",
+      "PedidoEntrada",
+      "LoginEntrada",
+      "ReabastecerEntrada",
+      "ManutencaoEntrada",
+      "ErroSaida",
+      "ProdutoSaida",
+      "StatusSaida",
+      "CreditoSaida",
+      "TrocoSaida",
+      "PedidoSaida",
+      "ReservatorioSaida",
+      "EstoqueSaida",
+      "LoginSaida",
+      "PrecoSaida",
+      "VendaSaida",
+      "RelatorioSaida"
+    ],
+    "funcoes": [
+      "_servico",
+      "_autenticacao",
+      "_operador",
+      "_status",
+      "_pedido",
+      "_estoque",
+      "_registrar_cliente",
+      "_registrar_operador",
+      "registrar_rotas",
+      "exigir_numero",
+      "produtos",
+      "status",
+      "credito",
+      "troco",
+      "criar_pedido",
+      "pedido",
+      "cancelar",
+      "login",
+      "estoque",
+      "reabastecer",
+      "preco",
+      "manutencao",
+      "limpeza",
+      "relatorio"
+    ],
+    "imports_internos": [
+      "maquina_cafe.dominio",
+      "maquina_cafe.seguranca",
+      "maquina_cafe.servico"
+    ]
+  },
+  {
+    "arquivo": "src/maquina_cafe/config.py",
+    "classes": [
+      "Configuracao"
+    ],
+    "funcoes": [
+      "do_ambiente"
+    ],
+    "imports_internos": []
+  },
+  {
+    "arquivo": "src/maquina_cafe/dominio.py",
+    "classes": [
+      "ErroNegocio",
+      "Estado",
+      "StatusPedido",
+      "Reservatorio",
+      "Produto",
+      "Estoque",
+      "Pedido",
+      "Maquina"
+    ],
+    "funcoes": [
+      "validar_acucar",
+      "__init__",
+      "consumo",
+      "suficiente",
+      "consumir",
+      "reabastecer",
+      "exigir_pronta",
+      "inserir_credito",
+      "devolver_troco",
+      "pedir",
+      "concluir_vencido",
+      "cancelar",
+      "manutencao",
+      "exigir_manutencao",
+      "limpar",
+      "reabastecer"
+    ],
+    "imports_internos": []
+  },
+  {
+    "arquivo": "src/maquina_cafe/main.py",
+    "classes": [],
+    "funcoes": [
+      "criar_app"
+    ],
+    "imports_internos": [
+      "maquina_cafe.api",
+      "maquina_cafe.config",
+      "maquina_cafe.dominio",
+      "maquina_cafe.persistencia",
+      "maquina_cafe.seguranca",
+      "maquina_cafe.servico"
+    ]
+  },
+  {
+    "arquivo": "src/maquina_cafe/persistencia.py",
+    "classes": [
+      "SessaoSQLite",
+      "RepositorioSQLite"
+    ],
+    "funcoes": [
+      "_pedido",
+      "__init__",
+      "maquina",
+      "salvar_maquina",
+      "produtos",
+      "produto",
+      "alterar_preco",
+      "inserir_pedido",
+      "pedido",
+      "pedido_em_preparo",
+      "salvar_pedido",
+      "vendas",
+      "__init__",
+      "_conectar",
+      "inicializar",
+      "transacao"
+    ],
+    "imports_internos": [
+      "maquina_cafe.dominio"
+    ]
+  },
+  {
+    "arquivo": "src/maquina_cafe/seguranca.py",
+    "classes": [
+      "Autenticacao"
+    ],
+    "funcoes": [
+      "__init__",
+      "login",
+      "validar",
+      "_resumo"
+    ],
+    "imports_internos": [
+      "maquina_cafe.config",
+      "maquina_cafe.dominio",
+      "maquina_cafe.servico"
+    ]
+  },
+  {
+    "arquivo": "src/maquina_cafe/servico.py",
+    "classes": [
+      "ServicoMaquina"
+    ],
+    "funcoes": [
+      "agora_utc",
+      "__init__",
+      "_operar",
+      "status",
+      "produtos",
+      "inserir_credito",
+      "troco",
+      "criar_pedido",
+      "pedido",
+      "cancelar",
+      "manutencao",
+      "limpar",
+      "reabastecer",
+      "alterar_preco",
+      "relatorio",
+      "criar",
+      "cancelar",
+      "mudar",
+      "limpar",
+      "repor",
+      "consultar"
+    ],
+    "imports_internos": [
+      "maquina_cafe.dominio",
+      "maquina_cafe.persistencia"
+    ]
+  }
+]
